@@ -35,7 +35,7 @@ Also add the dependency 'com.github.aucguy:PluginWrapper:0.0-SNAPSHOT' to it. No
             ...
         }
         dependencies {
-            compile "com.github.aucguy:PluginWrapper:0.0-SNAPSHOT"
+            classpath "com.github.aucguy.pluginWrapper:PluginWrapper:0.0-SNAPSHOT"
         }
     }
     apply plugin: 'PluginWrapper'
